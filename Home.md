@@ -2,5 +2,5 @@ Welcome to the rusp wiki!
 
 ### TODOs
 
-- [ ] GC
+- [x] GC
 - [ ] Tail-call optimisation
