@@ -6,3 +6,4 @@ Welcome to the rusp wiki!
 - [ ] Tail-call optimisation
 - [ ] Publish crate
 - [ ] Doc test
+- [ ] Better error message - Token location (line/col)
