@@ -4,3 +4,4 @@ Welcome to the rusp wiki!
 
 - [x] GC
 - [ ] Tail-call optimisation
+- [ ] Publish crate
