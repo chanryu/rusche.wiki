@@ -7,3 +7,4 @@ Welcome to the rusp wiki!
 - [ ] Publish crate
 - [ ] Doc test
 - [ ] Better error message - Token location (line/col)
+- [ ] Built-in functions for str, sym, num
