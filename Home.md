@@ -2,6 +2,7 @@ Welcome to the rusp wiki!
 
 ### TODOs
 
+- [ ] Tokenise negative number
 - [x] GC
 - [ ] Tail-call optimisation
 - [ ] Publish crate
