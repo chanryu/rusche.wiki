@@ -13,3 +13,4 @@ Welcome to the rusp wiki!
 - [ ] Rusp language documentation
 - [ ] Foreign object support
 - [ ] Move binary from `/src/bin` to `/examples`
+- [ ] Test coverage report
