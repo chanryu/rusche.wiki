@@ -11,3 +11,4 @@ Welcome to the rusp wiki!
 - [x] More built-in functions for num
 - [x] Built-in functions for str
 - [ ] Rusp language documentation
+- [ ] Foreign object support
