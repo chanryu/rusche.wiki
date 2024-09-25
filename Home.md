@@ -12,3 +12,4 @@ Welcome to the rusp wiki!
 - [x] Built-in functions for str
 - [ ] Rusp language documentation
 - [ ] Foreign object support
+- [ ] Move binary from `/src/bin` to `/examples`
