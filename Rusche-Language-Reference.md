@@ -1,4 +1,4 @@
-## General
+# General
 
 Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing a scheme interpreter, it is a full-blown general purpose programming language. Rusche support the following constructs:
 
@@ -8,15 +8,15 @@ Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing
 - Lexical scopes and binding
 - Macros using special forms like qusiquote (`` ` ``), unquote (`,`), unquote-splicing (`,@`)
 
-## Data Types
+# Data Types
 
 - `Number`: 64-bit floating point number
 - `String`: 
 - `Symbol`
 
-## Built-in Functions
+# Built-in Functions
 
-### Lisp Primitives - General
+## Lisp Primitives - General
 
 - `atom?`
 - `car`
@@ -30,7 +30,7 @@ Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing
 - `lambda`
 - `set!`
 
-### Lisp Primitives - Quotes
+## Lisp Primitives - Quotes
 
 - `quote`
 - `quasiquote`
@@ -38,7 +38,7 @@ Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing
 - `unquote-splicing` (`,@`)
 
 
-### Number Functions
+## Number Functions
 
 - `num?`
 - `num-add`
@@ -50,7 +50,7 @@ Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing
 - `num-greater`
 - `num-parse`
 
-### String Functions
+## String Functions
 
 - `str?`
 - `str-compare`
