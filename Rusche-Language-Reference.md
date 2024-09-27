@@ -2,10 +2,9 @@
 
 Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing a scheme interpreter, it is a full-blown general purpose programming language. Rusche support the following constructs:
 
-- Garbage Collection
-  - Uses reference counting + Mark-and-Sweep algorithm
+- Garbage collection
 - Tail-call optimization
-- Closure
+- Lambdas and closures
 - Lexical scopes and binding
 - Macros using special forms like qusiquote (`` ` ``), unquote (`,`), unquote-splicing (`,@`)
 
