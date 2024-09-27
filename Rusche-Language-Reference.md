@@ -16,7 +16,7 @@ Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing
 
 # Built-in Forms
 
-## Lisp Primitives - General
+## Scheme primitives
 
 - `atom?`
 - `car`
@@ -28,17 +28,17 @@ Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing
 - `eval`
 - `if`
 - `lambda`
+- `quote` (`'`)
 - `set!`
 
-## Lisp Primitives - Quotes
+## Macro support
 
-- `quote` (`'`)
 - `quasiquote` (`` ` ``)
 - `unquote` (`,`)
 - `unquote-splicing` (`,@`)
 
 
-## Number Functions
+## Number functions
 
 - `num?`
 - `num-add`
@@ -50,7 +50,7 @@ Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing
 - `num-greater`
 - `num-parse`
 
-## String Functions
+## String functions
 
 - `str?`
 - `str-compare`
