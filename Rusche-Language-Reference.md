@@ -32,8 +32,8 @@ Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing
 
 ## Lisp Primitives - Quotes
 
-- `quote`
-- `quasiquote`
+- `quote` (`'`)
+- `quasiquote` (`` ` ``)
 - `unquote` (`,`)
 - `unquote-splicing` (`,@`)
 
