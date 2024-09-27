@@ -41,13 +41,13 @@ Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing
 ## Number functions
 
 - `num?`
-- `num-add`
-- `num-subtract`
-- `num-multiply`
-- `num-divide`
-- `num-modulo`
-- `num-less`
-- `num-greater`
+- `num-add`, `+`
+- `num-subtract`, `-`
+- `num-multiply`, `*`
+- `num-divide`, `/`
+- `num-modulo`, `%`
+- `num-less`, `<`
+- `num-greater`, `>`
 - `num-parse`
 
 ## String functions
