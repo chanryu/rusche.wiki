@@ -1,3 +1,14 @@
+## General
+
+Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing a scheme interpreter, it is a full-blown general purpose programming language. Rusche support the following constructs:
+
+- Garbage Collection
+  - Uses reference counting + Mark-and-Sweep algorithm
+- Tail-call optimization
+- Closure
+- Lexical scopes and binding
+- Macros using special forms like qusiquote (`` ` ``), unquote (`,`), unquote-splicing (`,@`)
+
 ## Data Types
 
 - `Number`: 64-bit floating point number
@@ -6,7 +17,7 @@
 
 ## Built-in Functions
 
-### Lisp Primitives
+### Lisp Primitives - General
 
 - `atom?`
 - `car`
@@ -19,6 +30,14 @@
 - `if`
 - `lambda`
 - `set!`
+
+### Lisp Primitives - Quotes
+
+- `quote`
+- `quasiquote`
+- `unquote` (`,`)
+- `unquote-splicing` (`,@`)
+
 
 ### Number Functions
 
