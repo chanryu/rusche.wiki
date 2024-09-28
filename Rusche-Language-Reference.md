@@ -16,26 +16,26 @@ Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing
 
 # Forms and Procedures
 
-## Standard Forms
-
-| Purpose | Forms |
-| -- | -- |
-| Definition | `define` |
-| Binding constructs | `let` |
-| Conditional evaluation | `if` |
-| Sequential evaluation | `begin` |
-| Iteration | `lambda` |
-| Syntactic extension | `defmacro` |
-| Quoting | `quote` (`'`), `quasiquote` (`` ` ``), `unquote` (`,`), `unquote-splicing` (`,@`) |
-| Assignment | `set!` |
+## Scheme primitives
 
 - `atom?`
 - `car`
 - `cdr`
 - `cons`
+- `define`
+- `defmacro`
 - `eq?`
 - `eval`
+- `if`
+- `lambda`
+- `quote` (`'`)
+- `set!`
 
+## Macro support
+
+- `quasiquote` (`` ` ``)
+- `unquote` (`,`)
+- `unquote-splicing` (`,@`)
 
 ## Numeric procedures
 
