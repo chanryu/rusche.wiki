@@ -29,11 +29,8 @@ Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing
 - `if`
 - `lambda`
 - `quote` (`'`)
-- `set!`
-
-## Macro support
-
 - `quasiquote` (`` ` ``)
+- `set!`
 - `unquote` (`,`)
 - `unquote-splicing` (`,@`)
 
