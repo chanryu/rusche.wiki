@@ -16,7 +16,7 @@ Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing
 
 # Forms and Procedures
 
-## Scheme primitives
+## Primitives
 
 - `atom?`
 - `car`
@@ -33,6 +33,26 @@ Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing
 - `set!`
 - `unquote` (`,`)
 - `unquote-splicing` (`,@`)
+
+
+
+## Extended primitives (Prelude)
+
+- `append`
+- `apply`
+- `assoc`
+- `and`, `or`, `not`
+- `begin`
+- `caar`, `cadr`, `cdar`, `cdar`
+- `cond`
+- `let`
+- `list`
+- `map`
+- `null?`
+- `pair`
+- `while`
+
+##
 
 ## Numeric procedures
 
