@@ -25,6 +25,7 @@ Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing
 | Conditional evaluation | `if` |
 | Sequential evaluation | `begin` |
 | Iteration | `lambda` |
+| Syntactic extension | `defmacro` |
 | Quoting | `quote` (`'`), `quasiquote` (`` ` ``), `unquote` (`,`), `unquote-splicing` (`,@`) |
 | Assignment | `set!` |
 
@@ -32,20 +33,8 @@ Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing
 - `car`
 - `cdr`
 - `cons`
-- `define`
-- `defmacro`
 - `eq?`
 - `eval`
-- `if`
-- `lambda`
-- `quote` (`'`)
-- `set!`
-
-## Macro Forms
-
-- `quasiquote` (`` ` ``)
-- `unquote` (`,`)
-- `unquote-splicing` (`,@`)
 
 
 ## Numeric procedures
