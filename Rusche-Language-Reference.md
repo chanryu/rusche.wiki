@@ -14,9 +14,19 @@ Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing
 - `String`: 
 - `Symbol`
 
-# Built-in Forms
+# Forms and Procedures
 
-## Scheme primitives
+## Standard Forms
+
+| Purpose | Forms |
+| -- | -- |
+| Definition | `define` |
+| Binding constructs | `let` |
+| Conditional evaluation | `if` |
+| Sequential evaluation | `begin` |
+| Iteration | `lambda` |
+| Quoting | `quote` (`'`), `quasiquote` (`` ` ``), `unquote` (`,`), `unquote-splicing` (`,@`) |
+| Assignment | `set!` |
 
 - `atom?`
 - `car`
@@ -31,14 +41,14 @@ Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing
 - `quote` (`'`)
 - `set!`
 
-## Macro support
+## Macro Forms
 
 - `quasiquote` (`` ` ``)
 - `unquote` (`,`)
 - `unquote-splicing` (`,@`)
 
 
-## Number functions
+## Numeric procedures
 
 - `num?`
 - `num-add`, `+`
@@ -50,7 +60,7 @@ Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing
 - `num-greater`, `>`
 - `num-parse`
 
-## String functions
+## String procedures
 
 - `str?`
 - `str-compare`
