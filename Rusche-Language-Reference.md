@@ -10,9 +10,11 @@ Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing
 
 # Data Types
 
-- `Number`: 64-bit floating point number
-- `String`: 
-- `Symbol`
+Rusche supports 4 data types.
+
+- `Number`: 64-bit floating point number, e.g.) `1`, `-99.12`
+- `String`: Text, e.g.) "A quick brown fox"
+- `Symbol`: Name or identifier, e.g.) `car`, `num?`, `+`
 
 # Special Forms and Built-in Procedures
 
