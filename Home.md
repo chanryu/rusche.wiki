@@ -11,7 +11,7 @@ Welcome to the rusp wiki!
 - [x] More built-in functions for num
 - [x] Built-in functions for str
 - [ ] Rusp language documentation
-- [ ] Foreign object support
+- [x] Foreign object support
 - [x] Move binary from `/src/bin` to `/examples`
 - [ ] Test coverage report, Github badges in README.md
 - [ ] Better `Str` parse, print
