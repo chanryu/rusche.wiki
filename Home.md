@@ -7,7 +7,7 @@ Welcome to the rusp wiki!
 - [x] Tail-call optimisation
 - [ ] Publish crate
 - [ ] Doc test
-- [ ] Better error message - Token location (line/col)
+- [x] Token/Expr span (line/col) in error message
 - [x] More built-in functions for num
 - [x] Built-in functions for str
 - [ ] Rusp language documentation
