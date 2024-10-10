@@ -14,7 +14,7 @@ Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing
 - `String`: 
 - `Symbol`
 
-# Forms and Procedures
+# Special Forms and Built-in Procedures
 
 ## Primitives
 
