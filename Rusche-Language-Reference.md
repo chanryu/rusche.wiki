@@ -13,8 +13,9 @@ Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing
 Rusche supports 4 data types.
 
 - `Number`: 64-bit floating point number, e.g.) `1`, `-99.12`
-- `String`: Text, e.g.) "A quick brown fox"
+- `String`: Text, e.g.) `"A quick brown fox"`
 - `Symbol`: Name or identifier, e.g.) `car`, `num?`, `+`
+- `Foreign`: A wrapper data type to support external object. See [this example](https://github.com/chanryu/rusche/blob/main/examples/rusche-cli/builtin/vec.rs) to learn more.
 
 # Special Forms and Built-in Procedures
 
