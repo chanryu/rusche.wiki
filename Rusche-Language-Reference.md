@@ -21,6 +21,8 @@ Rusche supports 4 data types.
 
 ## Primitives
 
+The following forms and procedures are implemented via native functions.
+
 - `atom?`
 - `car`
 - `cdr`
@@ -38,8 +40,9 @@ Rusche supports 4 data types.
 - `unquote-splicing` (`,@`)
 
 
-
 ## Extended primitives (Prelude)
+
+The following extended primitives are implemented via Rusche itself. Please check [prelude.rs](https://github.com/chanryu/rusche/blob/main/src/prelude.rs) to see how they are actually implemented.
 
 - `append`
 - `apply`
@@ -55,9 +58,7 @@ Rusche supports 4 data types.
 - `pair`
 - `while`
 
-##
-
-## Numeric procedures
+## Number functions
 
 - `num?`
 - `num-add`, `+`
@@ -69,7 +70,7 @@ Rusche supports 4 data types.
 - `num-greater`, `>`
 - `num-parse`
 
-## String procedures
+## String functions
 
 - `str?`
 - `str-compare`
