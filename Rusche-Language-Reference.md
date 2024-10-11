@@ -1,4 +1,4 @@
-# General
+## General
 
 Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing a scheme interpreter, it is a full-blown general purpose programming language. Rusche support the following constructs:
 
@@ -8,7 +8,7 @@ Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing
 - Lexical scopes and binding
 - Macros using special forms like qusiquote (`` ` ``), unquote (`,`), unquote-splicing (`,@`)
 
-# Data Types
+## Data Types
 
 Rusche supports 4 data types.
 
@@ -17,9 +17,9 @@ Rusche supports 4 data types.
 - `Symbol`: Name or identifier, e.g.) `car`, `num?`, `+`
 - `Foreign`: A wrapper data type to support external object. See [this example](https://github.com/chanryu/rusche/blob/main/examples/rusche-cli/builtin/vec.rs) to learn more.
 
-# Special Forms and Built-in Procedures
+## Special Forms and Built-in Procedures
 
-## Primitives
+### Primitives
 
 The following forms and procedures are implemented via native functions.
 
@@ -40,7 +40,7 @@ The following forms and procedures are implemented via native functions.
 - `unquote-splicing` (`,@`)
 
 
-## Extended primitives (Prelude)
+### Extended primitives (Prelude)
 
 The following extended primitives are implemented via Rusche itself. Please check [prelude.rs](https://github.com/chanryu/rusche/blob/main/src/prelude.rs) to see how they are actually implemented.
 
@@ -58,7 +58,7 @@ The following extended primitives are implemented via Rusche itself. Please chec
 - `pair`
 - `while`
 
-## Number functions
+### Number functions
 
 - `num?`
 - `num-add`, `+`
@@ -70,7 +70,7 @@ The following extended primitives are implemented via Rusche itself. Please chec
 - `num-greater`, `>`
 - `num-parse`
 
-## String functions
+### String functions
 
 - `str?`
 - `str-compare`
