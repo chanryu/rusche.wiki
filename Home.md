@@ -15,3 +15,6 @@ Welcome to the rusp wiki!
 - [x] Move binary from `/src/bin` to `/examples`
 - [x] Test coverage report, Github badges in README.md
 - [ ] Better `Str` parse, print
+- [ ] Tutorial - How to embedded Rusche interpreter
+- [ ] Tutorial - How to write native function
+- [ ] Tutorial - How to write a foreign object wrapper (`Foreign`)
