@@ -272,6 +272,7 @@ Here’s the detailed description and examples for both the number functions and
 #### `str-slice`
   Extracts a substring from a string, given a start and end index.
   ```scheme
-  (str-slice "hello" 1 4) ; "ell"
-  (str-slice "world" 0 3) ; "wor"
+  (str-slice "hello" 1 4)    ; "ell"
+  (str-slice "world" 0 3)    ; "wor"
+  (str-slice "example" 1 -1) ; "xampl"
   ```
