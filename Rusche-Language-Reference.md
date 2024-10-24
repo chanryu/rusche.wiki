@@ -27,7 +27,8 @@ Rusche doesn't have a dedicated data type for boolean values. Instead, everythin
 
 The following forms and procedures are implemented via native functions.
 
-- `atom?`: Evaluates to true (`1`) if a given expression is an atom. Otherwise, false (`()`).
+#### `atom?`
+  Evaluates to true (`1`) if a given expression is an atom. Otherwise, false (`()`).
   ```scheme
   (atom? 123)      ; 1
   (atom? "str")    ; 1
@@ -36,14 +37,16 @@ The following forms and procedures are implemented via native functions.
   (atom? '(1 2 3)) ; ()
   ```
 
-- `car`: Returns the first element of a list.
+#### `car`
+  Returns the first element of a list.
   ```scheme
   (car '(1 2 3))   ; 1
   (car '((1 2) 3)) ; (1 2)
   (car '())        ; panic or error
   ```
 
-- `cdr`: Returns the rest of a list, excluding the first element.
+#### `cdr`
+  Returns the rest of a list, excluding the first element.
   ```scheme
   (cdr '(1 2 3))   ; (2 3)
   (cdr '((1 2) 3)) ; (3)
@@ -51,20 +54,23 @@ The following forms and procedures are implemented via native functions.
   (cdr '())        ; panic or error
   ```
 
-- `cons`: Creates a new pair by combining an element and a list (or another element).
+#### `cons`
+  Creates a new pair by combining an element and a list (or another element).
   ```scheme
   (cons 1 '(2 3))  ; (1 2 3)
   (cons '(1 2) 3)  ; ((1 2) . 3)
   (cons 1 '())     ; (1)
   ```
 
-- `lambda`: Creates an anonymous function or closure.
+#### `lambda`
+  Creates an anonymous function or closure.
   ```scheme
   (define add (lambda (x y) (+ x y)))
   (add 2 3)        ; 5
   ```
 
-- `define`: Binds a value to a symbol.
+#### `define`
+  Binds a value to a symbol.
   ```scheme
   (define x 42)    ; Binds 42 to the symbol 'x'
   ```
@@ -73,7 +79,8 @@ The following forms and procedures are implemented via native functions.
   (define (add a b) (+ a b))
   ```
 
-- `defmacro`: Defines a macro with custom behavior, evaluated in a delayed fashion.
+#### `defmacro`
+  Defines a macro with custom behavior, evaluated in a delayed fashion.
   ```scheme
   (defmacro unless (cond expr)
     `(if ,cond () ,expr))
@@ -81,52 +88,60 @@ The following forms and procedures are implemented via native functions.
   (unless (= 1 2) (print "Not equal"))  ; Prints "Not equal"
   ```
 
-- `eq?`: Compares two atoms for identity (returns true if they are the same atom).
+#### `eq?`
+  Compares two atoms for identity (returns true if they are the same atom).
   ```scheme
   (eq? 'a 'a)      ; 1
   (eq? 'a 'b)      ; ()
   (eq? '(1 2) '(1 2)) ; () ; List comparison not identity-based
   ```
 
-- `eval`: Evaluates an expression in the current environment.
+#### `eval`
+  Evaluates an expression in the current environment.
   ```scheme
   (eval '(+ 1 2))  ; 3
   (define x 10)
   (eval 'x)        ; 10
   ```
 
-- `if`: Conditional form that selects between two branches based on a condition.
+#### `if`
+  Conditional form that selects between two branches based on a condition.
   ```scheme
   (if (= 1 1) 'true 'false)  ; true
   (if (= 1 2) 'true 'false)  ; false
   ```
 
-- `set!`: Mutates the value of an already defined variable.
+#### `set!`
+  Mutates the value of an already defined variable.
   ```scheme
   (define x 5)
   (set! x 10)
   x                ; 10
   ```
 
-- `quote` (`'`): Prevents evaluation of the given expression.
+#### `quote` (`'`)
+  Prevents evaluation of the given expression.
   ```scheme
   (quote (1 2 3))  ; (1 2 3)
   '(1 2 3)         ; (1 2 3)
   ```
 
-- `quasiquote` (`` ` ``): Partially prevents evaluation of an expression, but allows evaluation within it via unquote.
+#### `quasiquote` (`` ` ``)
+  Partially prevents evaluation of an expression, but allows evaluation within it via unquote.
   ```scheme
   (define x 10)
   `(1 2 ,x)        ; (1 2 10)
   ```
 
-- `unquote` (`,`): Evaluates an expression within a quasiquoted expression.
+#### `unquote` (`,`)
+  Evaluates an expression within a quasiquoted expression.
   ```scheme
   (define y 20)
   `(1 ,y 3)        ; (1 20 3)
   ```
 
-- `unquote-splicing` (`,@`): Splices the result of evaluating a list within a quasiquoted list.
+#### `unquote-splicing` (`,@`)
+  Splices the result of evaluating a list within a quasiquoted list.
   ```scheme
   (define z '(4 5 6))
   `(1 2 ,@z)       ; (1 2 4 5 6)
