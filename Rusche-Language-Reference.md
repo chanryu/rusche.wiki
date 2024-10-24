@@ -148,7 +148,7 @@ The following forms and procedures are implemented via native functions.
   ```
 
 
-### Extended primitives (Prelude)
+### Extended primitives, a.k.a Prelude
 
 The following extended primitives are implemented via Rusche itself. Please check [prelude.rs](https://github.com/chanryu/rusche/blob/main/src/prelude.rs) to see how they are actually implemented.
 
