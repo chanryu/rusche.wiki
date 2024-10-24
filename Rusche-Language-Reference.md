@@ -166,22 +166,112 @@ The following extended primitives are implemented via Rusche itself. Please chec
 - `pair`
 - `while`
 
+Here’s the detailed description and examples for both the number functions and string functions:
+
 ### Number functions
 
-- `num?`
-- `num-add`, `+`
-- `num-subtract`, `-`
-- `num-multiply`, `*`
-- `num-divide`, `/`
-- `num-modulo`, `%`
-- `num-less`, `<`
-- `num-greater`, `>`
-- `num-parse`
+#### `num?`
+  Evaluates to true (`1`) if the given expression is a number, otherwise false (`()`).
+  ```scheme
+  (num? 123)    ; 1
+  (num? "123")  ; ()
+  (num? 'sym)   ; ()
+  ```
+
+#### `num-add`, `+`
+  Adds two or more numbers.
+  ```scheme
+  (+ 1 2 3)     ; 6
+  (num-add 1 2) ; 3
+  ```
+
+#### `num-subtract`, `-`
+  Subtracts two numbers (or more, in sequence).
+  ```scheme
+  (- 5 2)        ; 3
+  (- 10 4 2)     ; 4
+  (num-subtract 8 3) ; 5
+  ```
+
+#### `num-multiply`, `*`
+  Multiplies two or more numbers.
+  ```scheme
+  (* 2 3)        ; 6
+  (* 2 3 4)      ; 24
+  (num-multiply 5 6) ; 30
+  ```
+
+#### `num-divide`, `/`
+  Divides two numbers.
+  ```scheme
+  (/ 10 2)       ; 5
+  (num-divide 15 3) ; 5
+  ```
+
+#### `num-modulo`, `%`
+  Returns the remainder of dividing two numbers.
+  ```scheme
+  (% 10 3)       ; 1
+  (num-modulo 25 7) ; 4
+  ```
+
+#### `num-less`, `<`
+  Compares two numbers, returns true (`1`) if the first is less than the second, otherwise false (`()`).
+  ```scheme
+  (< 3 5)        ; 1
+  (< 10 5)       ; ()
+  (num-less 2 8) ; 1
+  ```
+
+#### `num-greater`, `>`
+  Compares two numbers, returns true (`1`) if the first is greater than the second, otherwise false (`()`).
+  ```scheme
+  (> 5 3)        ; 1
+  (> 2 4)        ; ()
+  (num-greater 7 6) ; 1
+  ```
+
+#### `num-parse`
+  Parses a string into a number if possible, otherwise returns false (`()`).
+  ```scheme
+  (num-parse "123")  ; 123
+  (num-parse "abc")  ; ()
+  ```
 
 ### String functions
 
-- `str?`
-- `str-compare`
-- `str-concat`
-- `str-length`
-- `str-slice`
+#### `str?`
+  Evaluates to true (`1`) if the given expression is a string, otherwise false (`()`).
+  ```scheme
+  (str? "hello")   ; 1
+  (str? 123)       ; ()
+  (str? 'sym)      ; ()
+  ```
+
+#### `str-compare`
+  Compares two strings lexicographically, returns `1` if the first is greater, `-1` if the second is greater, and `0` if they are equal.
+  ```scheme
+  (str-compare "abc" "def")  ; -1
+  (str-compare "xyz" "abc")  ; 1
+  (str-compare "same" "same"); 0
+  ```
+
+#### `str-concat`
+  Concatenates two or more strings.
+  ```scheme
+  (str-concat "hello" " " "world")  ; "hello world"
+  ```
+
+#### `str-length`
+  Returns the length of a string.
+  ```scheme
+  (str-length "hello")   ; 5
+  (str-length "")        ; 0
+  ```
+
+#### `str-slice`
+  Extracts a substring from a string, given a start and end index.
+  ```scheme
+  (str-slice "hello" 1 4) ; "ell"
+  (str-slice "world" 0 3) ; "wor"
+  ```
