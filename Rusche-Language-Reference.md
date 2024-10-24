@@ -17,6 +17,10 @@ Rusche supports 4 data types.
 - `Symbol`: Name or identifier, e.g.) `car`, `num?`, `+`
 - `Foreign`: A wrapper data type to support external object. See [this example](https://github.com/chanryu/rusche/blob/main/examples/rusche-cli/builtin/vec.rs) to learn more.
 
+## Boolean Values
+
+Rusche doesn't have a dedicated data type for boolean values. Instead, everything that's not an empty list (`()`) is truthy.
+
 ## Special Forms and Built-in Procedures
 
 ### Primitives
