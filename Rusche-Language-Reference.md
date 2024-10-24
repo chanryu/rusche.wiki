@@ -25,10 +25,6 @@ Rusche doesn't have a dedicated data type for boolean values. Instead, everythin
 
 ### Primitives
 
-Here’s the completion for the rest of the commands based on the style you used for `atom?`:
-
-### Primitives
-
 The following forms and procedures are implemented via native functions.
 
 - `atom?`: Evaluates to true (`1`) if a given expression is an atom. Otherwise, false (`()`).
