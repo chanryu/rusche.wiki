@@ -152,21 +152,7 @@ The following forms and procedures are implemented via native functions.
 
 The following extended primitives are implemented via Rusche itself. Please check [prelude.rs](https://github.com/chanryu/rusche/blob/main/src/prelude.rs) to see how they are actually implemented.
 
-- `append`
-- `apply`
-- `assoc`
-- `and`, `or`, `not`
-- `begin`
-- `caar`, `cadr`, `cdar`, `cdar`
-- `cond`
-- `let`
-- `list`
-- `map`
-- `null?`
-- `pair`
-- `while`
-
-Here’s the detailed description and examples for both the number functions and string functions:
+`append`, `apply`, `assoc`, `and`, `or`, `not`, `begin`, `caar`, `cadr`, `cdar`, `cdar`, `cond`, `let`, `list`, `map`, `null?`, `pair`, `while`
 
 ### Number functions
 
