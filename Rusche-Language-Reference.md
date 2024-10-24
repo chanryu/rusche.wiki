@@ -1,6 +1,6 @@
 ## General
 
-Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing a scheme interpreter, it is a full-blown general purpose programming language. Rusche support the following constructs:
+Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing a scheme interpreter, it is a full-blown general purpose programming language. Rusche support the following features & constructs:
 
 - Garbage collection
 - Tail-call optimization
