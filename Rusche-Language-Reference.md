@@ -231,13 +231,6 @@ Here’s the detailed description and examples for both the number functions and
   (num-greater 7 6) ; 1
   ```
 
-#### `num-parse`
-  Parses a string into a number if possible, otherwise returns false (`()`).
-  ```scheme
-  (num-parse "123")  ; 123
-  (num-parse "abc")  ; ()
-  ```
-
 ### String functions
 
 #### `str?`
