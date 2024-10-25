@@ -167,54 +167,54 @@ The following extended primitives are implemented via Rusche itself. Please chec
 #### `num-add`, `+`
   Adds two or more numbers.
   ```scheme
-  (+ 1 2 3)     ; 6
   (num-add 1 2) ; 3
+  (+ 1 2 3)     ; 6
   ```
 
 #### `num-subtract`, `-`
   Subtracts two numbers (or more, in sequence).
   ```scheme
-  (- 5 2)        ; 3
-  (- 10 4 2)     ; 4
   (num-subtract 8 3) ; 5
+  (- 5 2)            ; 3
+  (- 10 4 2)         ; 4
   ```
 
 #### `num-multiply`, `*`
   Multiplies two or more numbers.
   ```scheme
-  (* 2 3)        ; 6
-  (* 2 3 4)      ; 24
   (num-multiply 5 6) ; 30
+  (* 2 3)            ; 6
+  (* 2 3 4)          ; 24
   ```
 
 #### `num-divide`, `/`
   Divides two numbers.
   ```scheme
-  (/ 10 2)       ; 5
   (num-divide 15 3) ; 5
+  (/ 10 2).         ; 5
   ```
 
 #### `num-modulo`, `%`
   Returns the remainder of dividing two numbers.
   ```scheme
-  (% 10 3)       ; 1
   (num-modulo 25 7) ; 4
+  (% 10 3)          ; 1
   ```
 
 #### `num-less`, `<`
   Compares two numbers, returns true (`1`) if the first is less than the second, otherwise false (`()`).
   ```scheme
+  (num-less 2 8) ; 1
   (< 3 5)        ; 1
   (< 10 5)       ; ()
-  (num-less 2 8) ; 1
   ```
 
 #### `num-greater`, `>`
   Compares two numbers, returns true (`1`) if the first is greater than the second, otherwise false (`()`).
   ```scheme
-  (> 5 3)        ; 1
-  (> 2 4)        ; ()
   (num-greater 7 6) ; 1
+  (> 5 3)           ; 1
+  (> 2 4)           ; ()
   ```
 
 
