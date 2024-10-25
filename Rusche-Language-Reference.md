@@ -1,12 +1,13 @@
-## General
+## Overview
 
-Even though Rusche has a humble beginning, i.e., teaching myself Rust by writing a scheme interpreter, it is a full-blown general purpose programming language. Rusche support the following features & constructs:
+Rusche is a minimalist, zero-dependency language and library. This means that Rusche is not a “batteries-included” language; to make it truly useful as an embedded scripting language, you’ll need to add your own “batteries” (such as native functions and custom data types like vectors or hashmaps). However, Rusche is far from a toy language. It provides a robust foundation suitable for commercial-grade production environments. Rusche supports the following features and constructs:
 
 - Garbage collection
 - Tail-call optimization
 - Lambdas and closures
-- Lexical scopes and binding
-- Macros using special forms like qusiquote (`` ` ``), unquote (`,`), unquote-splicing (`,@`)
+- Lexical scoping and bindings
+- Macros using special forms such as quasiquote (`` ` ``), unquote (`,`), and unquote-splicing (`,@`)
+
 
 ## Data Types
 
